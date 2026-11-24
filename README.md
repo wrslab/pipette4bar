@@ -6,9 +6,9 @@ way, the other presses the tip ejector when it turns the other way. The pipette 
 
 | Folder | Content |
 |---|---|
-| [`hardware/`](hardware) | Assembly (STEP) and printed parts (STL) |
-| [`software/`](software) | Motor control (Python) and the linkage dimensions |
-| [`docs/`](docs) | Project page: overview, bill of materials, assembly guide, software |
+| [`hardware/`](hardware/README.md) | Assembly (STEP) and printed parts (STL) |
+| [`software/`](software/README.md) | Motor control (Python) and the linkage dimensions |
+| [`docs/`](docs/index.md) | Project page: overview, bill of materials, assembly guide, software |
 
 Quick start (after building; see [`docs/assembly.md`](docs/assembly.md)):
 

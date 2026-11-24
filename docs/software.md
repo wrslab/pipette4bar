@@ -1,6 +1,6 @@
 # Software
 
-The code is in [`software/`](../software); its [README](../software/README.md) has the details.
+The code is in `software/`; its [README](../software/README.md) has the details.
 
 | Part | What it does |
 |---|---|

@@ -2,7 +2,7 @@
 
 ## Printed parts
 
-Files are in [`hardware/stl`](../hardware/stl).
+Files are in `hardware/stl` (list: [hardware README](../hardware/README.md)).
 
 | Part | File | Qty | Notes |
 |---|---|---|---|
@@ -19,8 +19,8 @@ Files are in [`hardware/stl`](../hardware/stl).
 
 ## Metal alternatives (optional)
 
-Stiffer replacements for two printed parts: STEP for machining in [`hardware/step`](../hardware/step), STL in
-[`hardware/stl`](../hardware/stl).
+Stiffer replacements for two printed parts: STEP for machining in `hardware/step`, STL in
+`hardware/stl` (see the [hardware README](../hardware/README.md)).
 
 | Part | File | Replaces | Qty | Notes |
 |---|---|---|---|---|

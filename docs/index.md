@@ -22,5 +22,5 @@ A robot end-effector that operates a standard manual pipette with a single motor
 
 ## Downloads
 
-- Printable parts (STL): [`hardware/stl`](../hardware/stl)
-- Assembly and metal parts (STEP): [`hardware/step`](../hardware/step)
+- Printable parts (STL, `hardware/stl`) and assembly and metal parts (STEP, `hardware/step`): file list in the
+  [hardware README](../hardware/README.md)
