@@ -1,0 +1,51 @@
+{
+  "units": "mm, deg",
+  "motor": {
+    "theta0": 80.0,
+    "range": 51.785,
+    "direction": "CW",
+    "fb2_offset_delta": -29.029
+  },
+  "fb1": {
+    "f": 66.313,
+    "a": 22.257,
+    "b": 53.156,
+    "c": 12.5,
+    "p": 31.203,
+    "beta": -30.677,
+    "sigma": 1,
+    "press_point_start": [
+      -13.9,
+      94.25
+    ],
+    "press_point_end": [
+      -28.78,
+      54.25
+    ],
+    "transmission_angle_range": [
+      41.4,
+      112.8
+    ]
+  },
+  "fb2": {
+    "f": 66.313,
+    "a": 23.11,
+    "b": 60.0,
+    "c": 17.385,
+    "p": 37.977,
+    "beta": -174.296,
+    "sigma": -1,
+    "press_point_start": [
+      -25.59,
+      38.25
+    ],
+    "press_point_end": [
+      -36.05,
+      78.25
+    ],
+    "transmission_angle_range": [
+      49.6,
+      120.9
+    ]
+  }
+}
