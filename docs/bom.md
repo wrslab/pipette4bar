@@ -36,3 +36,4 @@ Stiffer replacements for two printed parts: STEP for machining in [`hardware/ste
 | Camera (optional) | Intel RealSense D405 | 1 |
 | Pipette | Gilson PIPETMAN P200L, 20 to 200 µL | 1 |
 | Joint pins | Ø3 mm: 2 × 49 mm (crank), 1 × 23 mm (rocker pivot), 2 × 12 mm (couplers) | 5 |
+| Oil-free bushings | 3 mm bore × 5 mm outer diameter × 5 mm long; pressed into the Ø5.1 holes of the two rockers (2 each) and the two couplers (1 each) | 6 |
