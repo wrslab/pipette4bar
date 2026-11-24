@@ -10,10 +10,10 @@ Files are in `hardware/stl` (list: [hardware README](../hardware/README.md)).
 | Pipette holder | `pipette_holder.stl` | 1 | |
 | Robot mount | `robot_adaptor_printed.stl` | 1 | or the metal version below |
 | Crank (FB1 + FB2, on the motor flange) | `crank_a1_a2.stl` | 1 | |
-| Coupler FB1 | `link_b1.stl` | 1 | |
-| Coupler FB2 | `link_b2.stl` | 1 | |
-| Rocker FB1 with press tip | `plunger_presser_c1.stl` | 1 | PLA creeps when the motor is warm; a heat-resistant material is recommended |
-| Rocker FB2 | `ejector_presser_c2.stl` | 1 | |
+| Coupler FB1 | `coupler_b1.stl` | 1 | |
+| Coupler FB2 | `coupler_b2.stl` | 1 | |
+| Rocker FB1 with press tip | `rocker_c1.stl` | 1 | PLA creeps when the motor is warm; a heat-resistant material is recommended |
+| Rocker FB2 | `rocker_c2.stl` | 1 | |
 | Pivot support (detachable) | `shaft_supporter_f.stl` | 1 | |
 | Camera holder | `camera_holder_printed.stl` | 1 | or the metal version below |
 

@@ -52,7 +52,7 @@ with Pipette() as p:            # moves to neutral; torque off on exit
 
 | File | What it does |
 |---|---|
-| `dimensions.npy` | Final dimensions of the two four-bar linkages (18 values, see `linkage.py`) |
+| `dimensions.npy` | Final dimensions of the two four-bar linkages (18 values, see `linkage.py`), in the frame and notation of the paper: $x$ from the motor towards the pipette, buttons on $x = 30$ mm |
 | `dimensions.json` | The same, readable (written by `linkage.py`) |
 | `linkage.py` | Kinematics: joint positions and press-point paths over the motor sweep; plots them with matplotlib |
 
