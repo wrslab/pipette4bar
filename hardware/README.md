@@ -16,13 +16,21 @@ orientation; orient them in the slicer).
 | `camera_holder_printed.stl` | Camera holder | frame |
 | `crank_a1_a2.stl` | Crank, both crank arms (a1, a2) on the motor horn | FB1 + FB2 |
 | `link_b1.stl` | Coupler | FB1 (plunger) |
-| `c1.stl` | Rocker with press tip | FB1 (plunger) |
+| `plunger_presser_c1.stl` | Rocker with press tip | FB1 (plunger) |
 | `link_b2.stl` | Coupler | FB2 (tip ejector) |
 | `ejector_presser_c2.stl` | Rocker | FB2 (tip ejector) |
+
+Metal alternatives (optional; each replaces the printed part of the same name, mm, in the part's own frame, not in
+the assembly frame):
+
+| File | Replaces | Notes |
+|---|---|---|
+| `robot_adaptor_metal.stl` | `robot_adaptor_printed.stl` | Robot mount (flange adapter) |
+| `camera_holder_metal.stl` | `camera_holder_printed.stl` | Camera holder, 2 mm plate |
 
 The joints use Ø3 mm pins (in the STEP model: 2 × 49 mm crank pins, 1 × 23 mm rocker pivot, 2 × 12 mm coupler
 pins); see the [bill of materials](../docs/bom.md).
 
-`c1.stl` and `shared_frame_f.stl` have a few open mesh edges from the CAD export; common slicers repair them on import.
+`plunger_presser_c1.stl` and `shared_frame_f.stl` have a few open mesh edges from the CAD export; common slicers repair them on import.
 
 Licence: CC BY 4.0 (see `LICENSE` in this folder).
