@@ -20,13 +20,13 @@ orientation; orient them in the slicer).
 | `link_b2.stl` | Coupler | FB2 (tip ejector) |
 | `ejector_presser_c2.stl` | Rocker | FB2 (tip ejector) |
 
-Metal alternatives (optional; each replaces the printed part of the same name, mm, in the part's own frame, not in
-the assembly frame):
+Metal alternatives (optional; each replaces the printed part of the same name). They are given as STEP for
+machining (`step/`, AP242) and as STL (`stl/`), mm, in the part's own frame, not in the assembly frame:
 
-| File | Replaces | Notes |
+| Files | Replaces | Notes |
 |---|---|---|
-| `robot_adaptor_metal.stl` | `robot_adaptor_printed.stl` | Robot mount (flange adapter) |
-| `camera_holder_metal.stl` | `camera_holder_printed.stl` | Camera holder, 2 mm plate |
+| `robot_adaptor_metal.step` / `.stl` | `robot_adaptor_printed.stl` | Robot mount (flange adapter) |
+| `camera_holder_metal.step` / `.stl` | `camera_holder_printed.stl` | Camera holder, 2 mm plate |
 
 The joints use Ø3 mm pins (in the STEP model: 2 × 49 mm crank pins, 1 × 23 mm rocker pivot, 2 × 12 mm coupler
 pins); see the [bill of materials](../docs/bom.md).

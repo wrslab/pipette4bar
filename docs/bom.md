@@ -24,7 +24,8 @@ Print settings: TODO (layer height, infill, orientation of each part).
 
 ## Metal alternatives (optional)
 
-Stiffer replacements for two printed parts, also in [`hardware/stl`](../hardware/stl).
+Stiffer replacements for two printed parts: STEP for machining in [`hardware/step`](../hardware/step), STL in
+[`hardware/stl`](../hardware/stl).
 
 | Part | File | Replaces | Qty | Material | Notes |
 |---|---|---|---|---|---|
