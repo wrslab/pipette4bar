@@ -15,10 +15,10 @@ orientation; orient them in the slicer).
 | `robot_adaptor_printed.stl` | Robot mount (flange adapter) | frame |
 | `camera_holder_printed.stl` | Camera holder | frame |
 | `crank_a1_a2.stl` | Crank, both crank arms (a1, a2) on the motor horn | FB1 + FB2 |
-| `b1.stl` | Coupler | FB1 (plunger) |
+| `link_b1.stl` | Coupler | FB1 (plunger) |
 | `c1.stl` | Rocker with press tip | FB1 (plunger) |
-| `b2.stl` | Coupler | FB2 (tip ejector) |
-| `c2.stl` | Rocker | FB2 (tip ejector) |
+| `link_b2.stl` | Coupler | FB2 (tip ejector) |
+| `ejector_presser_c2.stl` | Rocker | FB2 (tip ejector) |
 
 The joints use Ø3 mm pins (in the STEP model: 2 × 49 mm crank pins, 1 × 23 mm rocker pivot, 2 × 12 mm coupler
 pins); see the [bill of materials](../docs/bom.md).

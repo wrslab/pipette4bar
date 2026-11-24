@@ -13,10 +13,10 @@ Files are in [`hardware/stl`](../hardware/stl).
 | Pipette holder | `pipette_holder.stl` | 1 | TODO | |
 | Robot mount plate | `robot_adaptor_printed.stl` | 1 | TODO | |
 | Crank (FB1 + FB2, on the motor flange) | `crank_a1_a2.stl` | 1 | TODO | |
-| Coupler FB1 | `b1.stl` | 1 | TODO | |
-| Coupler FB2 | `b2.stl` | 1 | TODO | |
+| Coupler FB1 | `link_b1.stl` | 1 | TODO | |
+| Coupler FB2 | `link_b2.stl` | 1 | TODO | |
 | Rocker FB1 with press tip | `c1.stl` | 1 | TODO | PLA creeps when the motor is warm; a heat-resistant material is recommended |
-| Rocker FB2 | `c2.stl` | 1 | TODO | |
+| Rocker FB2 | `ejector_presser_c2.stl` | 1 | TODO | |
 | Pivot support (detachable) | `shaft_supporter_f.stl` | 1 | TODO | |
 | Camera holder | `camera_holder_printed.stl` | 1 | TODO | |
 
