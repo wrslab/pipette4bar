@@ -16,16 +16,11 @@ A robot end-effector that operates a standard manual pipette with a single motor
 
 ## Build one
 
-1. [Bill of materials](bom.md): printed parts, purchased parts and where to buy them
-2. [Assembly guide](assembly.md): step-by-step instructions and videos
+1. [Bill of materials](bom.md): printed parts and purchased parts
+2. [Assembly guide](assembly.md): assembly steps
 3. [Software](software.md): motor control and linkage dimensions
 
 ## Downloads
 
 - Printable parts (STL): [`hardware/stl`](../hardware/stl)
-- Assembly (STEP): [`hardware/step`](../hardware/step)
-- Assembly guide (PDF / PPTX): TODO
-
-## Paper
-
-TODO: title, authors, venue and link after acceptance.
+- Assembly and metal parts (STEP): [`hardware/step`](../hardware/step)
