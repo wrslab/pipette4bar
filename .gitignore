@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 *.csv
+!software/figures/data/*.csv
+software/figures/out/

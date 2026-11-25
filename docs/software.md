@@ -6,6 +6,7 @@ The code is in `software/`; its [README](../software/README.md) has the details.
 |---|---|
 | Motor control (`software/control`) | Dynamixel XM430 over RS-485, current-based position mode. Every press ends at a stall: the first stop at a low current cap, the full stroke at a high cap, the tip ejector in the opposite direction. One calibration per build (`calibrate.py`). |
 | Linkage dimensions (`software/design`) | Final dimensions of the two four-bar linkages and their kinematics (`linkage.py`). |
+| Optimization (`software/optimization`, `envelope`, `figures`) | Two-step dimensional optimization, press-tip envelope, and the scripts that reproduce the figures of the paper; see [OPTIMIZATION.md](../software/OPTIMIZATION.md). |
 
 Quick start:
 

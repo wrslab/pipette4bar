@@ -1,3 +1,7 @@
-pyserial>=3.5
-numpy>=1.21
-matplotlib>=3.5  # optional, for design/linkage.py plots
+numpy
+scipy
+matplotlib
+shapely
+opencv-python
+pillow
+pyserial

@@ -1,6 +1,7 @@
 # Software
 
-Python 3.8 or newer. Install the dependencies:
+The optimization of the linkage dimensions, the press-tip envelope and the scripts that reproduce the figures of
+the paper are described in [OPTIMIZATION.md](OPTIMIZATION.md). Python 3.10; install the dependencies:
 
 ```
 pip install -r requirements.txt
