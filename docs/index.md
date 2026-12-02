@@ -2,17 +2,31 @@
 
 A robot end-effector that operates a standard manual pipette with a single motor.
 
-![Prototype and the stacked four-bar linkages](img/fig_concept.png)
+<video controls muted playsinline preload="metadata" poster="video/pipetting_poster.jpg" style="width:100%">
+<source src="video/pipetting.mp4" type="video/mp4">
+</video>
+
+*The end-effector mounted on a DENSO COBOTTA and running a full pipetting cycle: tip pickup, aspiration,
+dispensing (with a close-up of the tip), and tip ejection. Twice the real speed, except the dispensing.*
 
 - **One motor, two buttons.** Two four-bar linkages are stacked on one motor flange and share one frame. Turning
   the motor one way presses the two-stage plunger (FB1); turning it the other way presses the tip ejector (FB2).
 - **Uses the pipette you already have.** The pipette (Gilson PIPETMAN P200L, 20 to 200 µL) is not modified and can
   be exchanged in about one minute.
-- **Mounts on different robots.** A flange plate on the back; shown here on a DENSO COBOTTA.
+- **Mounts on different robots.** A flange plate on the back; shown in the video on a DENSO COBOTTA.
 
-| Linkage side | Robot-mount side | On a COBOTTA (simulation) |
-|---|---|---|
-| ![](img/onshape_ee_linkage.png) | ![](img/onshape_ee_mount.png) | ![](img/cobotta_overall.png) |
+## How it works
+
+![Prototype with the two four-bar linkages drawn on it](img/fig_concept.png)
+
+The two four-bar linkages drawn on the prototype: (a) the front linkage FB1 presses the plunger, (b) the rear
+linkage FB2 presses the tip ejector. The crank on the motor (green) and the frame (yellow) are shared.
+
+## CAD model
+
+| Linkage side | Robot-mount side |
+|---|---|
+| ![](img/onshape_ee_linkage.png) | ![](img/onshape_ee_mount.png) |
 
 ## Build one
 
