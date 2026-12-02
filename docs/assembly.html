@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Assembly · Single-Motor Pipette End-Effector</title>
+<style>
+:root { --ink: #1d2733; --muted: #5a6573; --line: #d9dee5; --bg: #ffffff; --soft: #f4f6f9; --accent: #1d4fa0;
+        --band: #16324f; --band-ink: #ffffff; --code: #eef1f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e4e8ee; --muted: #a5afbc; --line: #34404e; --bg: #11161c; --soft: #18202a; --accent: #7fb2f0;
+          --band: #0d2236; --band-ink: #ffffff; --code: #1c2530; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+       font: 16px/1.6 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+header { background: var(--band); color: var(--band-ink); }
+header .in, nav .in, main { max-width: 960px; margin: 0 auto;
+       padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header .in { padding-block: 28px 22px; }
+header .site { font-size: 1.6rem; font-weight: 650; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+header .tag { margin: 4px 0 0; opacity: .85; }
+nav { border-bottom: 1px solid var(--line); background: var(--soft); }
+nav .in { display: flex; flex-wrap: wrap; gap: 4px 20px; padding-block: 10px; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 550; }
+nav a.on { color: var(--accent); border-bottom: 2px solid var(--accent); }
+main { padding-block: 24px 56px; }
+h1 { font-size: 1.7rem; margin: .2em 0 .6em; text-wrap: balance; }
+h2 { font-size: 1.3rem; margin: 1.8em 0 .6em; padding-bottom: .25em; border-bottom: 1px solid var(--line); }
+p, li { max-width: 72ch; }
+a { color: var(--accent); }
+img { max-width: 100%; height: auto; border-radius: 4px; }
+.tw { overflow-x: auto; margin: 1em 0; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
+th { background: var(--soft); }
+code { background: var(--code); padding: .1em .35em; border-radius: 3px; font-size: .9em;
+       font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+pre { background: var(--code); padding: 12px 14px; border-radius: 4px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+footer .in { max-width: 960px; margin: 0 auto; padding: 14px max(16px, env(safe-area-inset-right, 0px)) 24px
+       max(16px, env(safe-area-inset-left, 0px)); }
+</style>
+</head>
+<body>
+<header><div class="in"><p class="site">Single-Motor Pipette End-Effector</p><p class="tag">A robot end-effector that operates a standard manual pipette with one motor</p></div></header>
+<nav><div class="in"><a href="index.html">Overview</a><a href="bom.html">Bill of materials</a><a href="assembly.html" class=on>Assembly</a><a href="software.html">Software</a><a href="https://anonymous.4open.science/r/pipette-ee-69C7/">Files</a></div></nav>
+<main>
+<h1>Assembly guide</h1>
+<h2>Steps</h2>
+<ol>
+<li>Print the parts (<a href="bom.html">bill of materials</a>) and remove the supports.</li>
+<li>Press the oil-free bushings into the links.</li>
+<li>Fix the motor in the frame and the crank on the motor flange.</li>
+<li>Mount the pivot shaft and the two rockers on the pivot support.</li>
+<li>Connect the couplers to the crank and to the rockers with the joint pins.</li>
+<li>Screw the robot mount and the camera holder to the frame.</li>
+<li>Insert the pipette and close the pivot support.</li>
+<li>Connect the motor, run <code>calibrate.py</code> (see <a href="software.html">software</a>) and test both buttons without liquid.</li>
+</ol>
+</main>
+<footer><div class="in">Static page built from docs/assembly.md by tools/build_docs_html.py. Code: MIT license; see the
+repository for the hardware files.</div></footer>
+</body>
+</html>

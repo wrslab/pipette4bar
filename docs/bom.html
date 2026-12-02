@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bill of materials · Single-Motor Pipette End-Effector</title>
+<style>
+:root { --ink: #1d2733; --muted: #5a6573; --line: #d9dee5; --bg: #ffffff; --soft: #f4f6f9; --accent: #1d4fa0;
+        --band: #16324f; --band-ink: #ffffff; --code: #eef1f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e4e8ee; --muted: #a5afbc; --line: #34404e; --bg: #11161c; --soft: #18202a; --accent: #7fb2f0;
+          --band: #0d2236; --band-ink: #ffffff; --code: #1c2530; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+       font: 16px/1.6 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+header { background: var(--band); color: var(--band-ink); }
+header .in, nav .in, main { max-width: 960px; margin: 0 auto;
+       padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header .in { padding-block: 28px 22px; }
+header .site { font-size: 1.6rem; font-weight: 650; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+header .tag { margin: 4px 0 0; opacity: .85; }
+nav { border-bottom: 1px solid var(--line); background: var(--soft); }
+nav .in { display: flex; flex-wrap: wrap; gap: 4px 20px; padding-block: 10px; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 550; }
+nav a.on { color: var(--accent); border-bottom: 2px solid var(--accent); }
+main { padding-block: 24px 56px; }
+h1 { font-size: 1.7rem; margin: .2em 0 .6em; text-wrap: balance; }
+h2 { font-size: 1.3rem; margin: 1.8em 0 .6em; padding-bottom: .25em; border-bottom: 1px solid var(--line); }
+p, li { max-width: 72ch; }
+a { color: var(--accent); }
+img { max-width: 100%; height: auto; border-radius: 4px; }
+.tw { overflow-x: auto; margin: 1em 0; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
+th { background: var(--soft); }
+code { background: var(--code); padding: .1em .35em; border-radius: 3px; font-size: .9em;
+       font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+pre { background: var(--code); padding: 12px 14px; border-radius: 4px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+footer .in { max-width: 960px; margin: 0 auto; padding: 14px max(16px, env(safe-area-inset-right, 0px)) 24px
+       max(16px, env(safe-area-inset-left, 0px)); }
+</style>
+</head>
+<body>
+<header><div class="in"><p class="site">Single-Motor Pipette End-Effector</p><p class="tag">A robot end-effector that operates a standard manual pipette with one motor</p></div></header>
+<nav><div class="in"><a href="index.html">Overview</a><a href="bom.html" class=on>Bill of materials</a><a href="assembly.html">Assembly</a><a href="software.html">Software</a><a href="https://anonymous.4open.science/r/pipette-ee-69C7/">Files</a></div></nav>
+<main>
+<h1>Bill of materials</h1>
+<h2>Printed parts</h2>
+<p>Files are in <code>hardware/stl</code> (list: <a href="https://anonymous.4open.science/r/pipette-ee-69C7/hardware/README.md">hardware README</a>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>File</th>
+<th>Qty</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shared frame (fixed pivots)</td>
+<td><code>shared_frame_f.stl</code></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Pipette holder</td>
+<td><code>pipette_holder.stl</code></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Robot mount</td>
+<td><code>robot_adaptor_printed.stl</code></td>
+<td>1</td>
+<td>or the metal version below</td>
+</tr>
+<tr>
+<td>Crank (FB1 + FB2, on the motor flange)</td>
+<td><code>crank_a1_a2.stl</code></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Coupler FB1</td>
+<td><code>coupler_b1.stl</code></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Coupler FB2</td>
+<td><code>coupler_b2.stl</code></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Rocker FB1 with press tip</td>
+<td><code>rocker_c1.stl</code></td>
+<td>1</td>
+<td>PLA creeps when the motor is warm; a heat-resistant material is recommended</td>
+</tr>
+<tr>
+<td>Rocker FB2</td>
+<td><code>rocker_c2.stl</code></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Pivot support (detachable)</td>
+<td><code>shaft_supporter_f.stl</code></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Camera holder</td>
+<td><code>camera_holder_printed.stl</code></td>
+<td>1</td>
+<td>or the metal version below</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Metal alternatives (optional)</h2>
+<p>Stiffer replacements for two printed parts: STEP for machining in <code>hardware/step</code>, STL in
+<code>hardware/stl</code> (see the <a href="https://anonymous.4open.science/r/pipette-ee-69C7/hardware/README.md">hardware README</a>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>File</th>
+<th>Replaces</th>
+<th>Qty</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Robot mount</td>
+<td><code>robot_adaptor_metal.step</code></td>
+<td><code>robot_adaptor_printed.stl</code></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Camera holder</td>
+<td><code>camera_holder_metal.step</code></td>
+<td><code>camera_holder_printed.stl</code></td>
+<td>1</td>
+<td>2 mm plate</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Purchased parts</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Specification</th>
+<th>Qty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Servo motor</td>
+<td>ROBOTIS Dynamixel XM430-W350-R</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Motor interface</td>
+<td>RS-485 / TTL adapter for Dynamixel (e.g. ROBOTIS U2D2)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Camera (optional)</td>
+<td>Intel RealSense D405</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Pipette</td>
+<td>Gilson PIPETMAN P200L, 20 to 200 µL</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Joint pins</td>
+<td>Ø3 mm: 2 × 49 mm (crank), 1 × 23 mm (rocker pivot), 2 × 12 mm (couplers)</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Oil-free bushings</td>
+<td>3 mm bore × 5 mm outer diameter × 5 mm long; pressed into the Ø5.1 holes of the two rockers (2 each) and the two couplers (1 each)</td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+</main>
+<footer><div class="in">Static page built from docs/bom.md by tools/build_docs_html.py. Code: MIT license; see the
+repository for the hardware files.</div></footer>
+</body>
+</html>
