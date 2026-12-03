@@ -16,6 +16,16 @@ A robot end-effector that operates a standard manual pipette with a single motor
 next one follows automatically): tip pickup, aspiration, dispensing (with a close-up of the tip), and tip ejection.
 Twice the real speed, except the dispensing.*
 
+<div class="chap">
+<video controls muted playsinline preload="metadata" poster="video/qr_1.jpg" src="video/qr_1.mp4"></video>
+<ol>
+<li><button type="button" data-src="video/qr_1.mp4" data-poster="video/qr_1.jpg"><b>1</b> Pipette taken out <span>0:23</span></button></li>
+<li><button type="button" data-src="video/qr_2.mp4" data-poster="video/qr_2.jpg"><b>2</b> Pipette put back <span>0:34</span></button></li>
+</ol>
+</div>
+
+*The pipette taken out of the end-effector and put back, in two chapters; twice the real speed.*
+
 - **One motor, two buttons.** Two four-bar linkages are stacked on one motor flange and share one frame. Turning
   the motor one way presses the two-stage plunger (FB1); turning it the other way presses the tip ejector (FB2).
 - **Uses the pipette you already have.** The pipette (Gilson PIPETMAN P200L, 20 to 200 µL) is not modified and can
@@ -47,15 +57,3 @@ linkage FB2 presses the tip ejector. The crank on the motor (green) and the fram
 
 - Printable parts (STL, `hardware/stl`) and assembly and metal parts (STEP, `hardware/step`): file list in the
   [hardware README](../hardware/README.md)
-
-## Quick release
-
-<div class="chap">
-<video controls muted playsinline preload="metadata" poster="video/qr_1.jpg" src="video/qr_1.mp4"></video>
-<ol>
-<li><button type="button" data-src="video/qr_1.mp4" data-poster="video/qr_1.jpg"><b>1</b> Pipette taken out <span>0:23</span></button></li>
-<li><button type="button" data-src="video/qr_2.mp4" data-poster="video/qr_2.jpg"><b>2</b> Pipette put back <span>0:34</span></button></li>
-</ol>
-</div>
-
-*The pipette taken out of the end-effector and put back, in two chapters; twice the real speed.*
