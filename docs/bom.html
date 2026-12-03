@@ -33,6 +33,15 @@ img { max-width: 100%; height: auto; border-radius: 4px; }
 .row figure { margin: 0; min-width: 0; flex-basis: 0; }
 .row img { display: block; width: 100%; }
 .row figcaption { font-size: .9rem; text-align: center; margin-top: 4px; }
+.chap video { display: block; width: 100%; background: #000; border-radius: 4px; }
+.chap ol { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.chap li { max-width: none; }
+.chap button { font: inherit; font-size: .9rem; cursor: pointer; border: 1px solid var(--line); background: var(--soft);
+               color: var(--ink); border-radius: 4px; padding: 4px 10px; }
+.chap button b { color: var(--accent); margin-right: 2px; }
+.chap button span { color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+.chap button.on { border-color: var(--accent); background: var(--accent); color: var(--bg); }
+.chap button.on b, .chap button.on span { color: var(--bg); }
 .tw { overflow-x: auto; margin: 1em 0; }
 table { border-collapse: collapse; width: 100%; font-size: .95rem; }
 th, td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
@@ -200,5 +209,21 @@ footer .in { max-width: 960px; margin: 0 auto; padding: 14px max(16px, env(safe-
 </main>
 <footer><div class="in">Static page built from docs/bom.md by tools/build_docs_html.py. Code: MIT license; see the
 repository for the hardware files.</div></footer>
+<script>
+/* chapter players: the mirror server cannot serve parts of a file, so a video cannot be seeked there; each chapter is
+   its own short file instead. Click a chapter to play it; at the end of one the next one starts. */
+document.querySelectorAll('.chap').forEach(function (box) {
+  var v = box.querySelector('video'), bs = box.querySelectorAll('button'), cur = 0;
+  function go(i, play) {
+    cur = i; bs.forEach(function (b, k) { b.classList.toggle('on', k === i); });
+    v.poster = bs[i].dataset.poster; v.src = bs[i].dataset.src; v.load();
+    if (play) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  }
+  bs.forEach(function (b, k) { b.addEventListener('click', function () { go(k, true); }); });
+  v.addEventListener('ended', function () { if (cur + 1 < bs.length) go(cur + 1, true); });
+  bs[0].classList.add('on');
+});
+</script>
+
 </body>
 </html>

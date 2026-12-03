@@ -2,13 +2,19 @@
 
 A robot end-effector that operates a standard manual pipette with a single motor.
 
-<video controls muted playsinline preload="metadata" poster="video/pipetting_poster.jpg" style="width:100%">
-<source src="https://anonymous.4open.science/api/repo/pipette-ee-69C7/file/docs/video/pipetting.mp4" type="video/mp4">
-<source src="video/pipetting.mp4" type="video/mp4">
-</video>
+<div class="chap">
+<video controls muted playsinline preload="metadata" poster="video/pip_1.jpg" src="video/pip_1.mp4"></video>
+<ol>
+<li><button type="button" data-src="video/pip_1.mp4" data-poster="video/pip_1.jpg"><b>1</b> Tip pickup <span>0:11</span></button></li>
+<li><button type="button" data-src="video/pip_2.mp4" data-poster="video/pip_2.jpg"><b>2</b> Aspiration <span>0:11</span></button></li>
+<li><button type="button" data-src="video/pip_3.mp4" data-poster="video/pip_3.jpg"><b>3</b> Dispensing, close-up of the tip <span>0:17</span></button></li>
+<li><button type="button" data-src="video/pip_4.mp4" data-poster="video/pip_4.jpg"><b>4</b> Tip ejection <span>0:11</span></button></li>
+</ol>
+</div>
 
-*The end-effector mounted on a DENSO COBOTTA and running a full pipetting cycle: tip pickup, aspiration,
-dispensing (with a close-up of the tip), and tip ejection. Twice the real speed, except the dispensing.*
+*The end-effector on a DENSO COBOTTA running a full pipetting cycle, in four chapters (click one to jump to it; the
+next one follows automatically): tip pickup, aspiration, dispensing (with a close-up of the tip), and tip ejection.
+Twice the real speed, except the dispensing.*
 
 - **One motor, two buttons.** Two four-bar linkages are stacked on one motor flange and share one frame. Turning
   the motor one way presses the two-stage plunger (FB1); turning it the other way presses the tip ejector (FB2).

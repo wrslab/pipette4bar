@@ -33,6 +33,15 @@ img { max-width: 100%; height: auto; border-radius: 4px; }
 .row figure { margin: 0; min-width: 0; flex-basis: 0; }
 .row img { display: block; width: 100%; }
 .row figcaption { font-size: .9rem; text-align: center; margin-top: 4px; }
+.chap video { display: block; width: 100%; background: #000; border-radius: 4px; }
+.chap ol { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.chap li { max-width: none; }
+.chap button { font: inherit; font-size: .9rem; cursor: pointer; border: 1px solid var(--line); background: var(--soft);
+               color: var(--ink); border-radius: 4px; padding: 4px 10px; }
+.chap button b { color: var(--accent); margin-right: 2px; }
+.chap button span { color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+.chap button.on { border-color: var(--accent); background: var(--accent); color: var(--bg); }
+.chap button.on b, .chap button.on span { color: var(--bg); }
 .tw { overflow-x: auto; margin: 1em 0; }
 table { border-collapse: collapse; width: 100%; font-size: .95rem; }
 th, td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
@@ -51,14 +60,25 @@ footer .in { max-width: 960px; margin: 0 auto; padding: 14px max(16px, env(safe-
 <nav><div class="in"><a href="index.html">Overview</a><a href="bom.html">Bill of materials</a><a href="assembly.html" class=on>Assembly</a><a href="software.html">Software</a><a href="https://anonymous.4open.science/r/pipette-ee-69C7/">Files</a></div></nav>
 <main>
 <h1>Assembly guide</h1>
-<video controls muted playsinline preload="metadata" poster="video/assembly_poster.jpg" style="width:100%">
-<source src="https://anonymous.4open.science/api/repo/pipette-ee-69C7/file/docs/video/assembly.mp4" type="video/mp4">
-<source src="video/assembly.mp4" type="video/mp4">
-</video>
+<div class="chap">
+<video controls muted playsinline preload="metadata" poster="video/asm_1.jpg" src="video/asm_1.mp4"></video>
+<ol>
+<li><button type="button" data-src="video/asm_1.mp4" data-poster="video/asm_1.jpg"><b>1</b> Bushings pressed in <span>0:17</span></button></li>
+<li><button type="button" data-src="video/asm_2.mp4" data-poster="video/asm_2.jpg"><b>2</b> Insert nuts melted in <span>0:33</span></button></li>
+<li><button type="button" data-src="video/asm_3.mp4" data-poster="video/asm_3.jpg"><b>3</b> Frame and motor <span>0:44</span></button></li>
+<li><button type="button" data-src="video/asm_4.mp4" data-poster="video/asm_4.jpg"><b>4</b> Couplers and cranks <span>1:09</span></button></li>
+<li><button type="button" data-src="video/asm_5.mp4" data-poster="video/asm_5.jpg"><b>5</b> Rockers and pivot support <span>0:42</span></button></li>
+<li><button type="button" data-src="video/asm_6.mp4" data-poster="video/asm_6.jpg"><b>6</b> Crank on the motor flange <span>0:47</span></button></li>
+<li><button type="button" data-src="video/asm_7.mp4" data-poster="video/asm_7.jpg"><b>7</b> Camera <span>0:43</span></button></li>
+<li><button type="button" data-src="video/asm_8.mp4" data-poster="video/asm_8.jpg"><b>8</b> Pipette and pivot support <span>0:31</span></button></li>
+<li><button type="button" data-src="video/asm_9.mp4" data-poster="video/asm_9.jpg"><b>9</b> Quick release: pipette out and back in <span>0:56</span></button></li>
+</ol>
+</div>
 
-<p><em>Assembly of the end-effector (about 5 min 25 s, twice the real speed, short pauses cut): bushings pressed into the
-printed parts, insert nuts embedded with a soldering iron, then the end-effector assembled from the prepared parts.
-Mounting on the robot is shown at the start of the pipetting video on the <a href="index.html">overview</a> page.</em></p>
+<p><em>Assembly of the end-effector in nine chapters (click one to jump to it; the next one follows automatically), twice
+the real speed, short pauses cut: bushings pressed into the printed parts, insert nuts embedded with a soldering
+iron, the end-effector assembled from the prepared parts, and finally the quick release of the pipette (taken out
+and put back).</em></p>
 <h2>Steps</h2>
 <ol>
 <li>Print the parts (<a href="bom.html">bill of materials</a>) and remove the supports.</li>
@@ -73,5 +93,21 @@ Mounting on the robot is shown at the start of the pipetting video on the <a hre
 </main>
 <footer><div class="in">Static page built from docs/assembly.md by tools/build_docs_html.py. Code: MIT license; see the
 repository for the hardware files.</div></footer>
+<script>
+/* chapter players: the mirror server cannot serve parts of a file, so a video cannot be seeked there; each chapter is
+   its own short file instead. Click a chapter to play it; at the end of one the next one starts. */
+document.querySelectorAll('.chap').forEach(function (box) {
+  var v = box.querySelector('video'), bs = box.querySelectorAll('button'), cur = 0;
+  function go(i, play) {
+    cur = i; bs.forEach(function (b, k) { b.classList.toggle('on', k === i); });
+    v.poster = bs[i].dataset.poster; v.src = bs[i].dataset.src; v.load();
+    if (play) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  }
+  bs.forEach(function (b, k) { b.addEventListener('click', function () { go(k, true); }); });
+  v.addEventListener('ended', function () { if (cur + 1 < bs.length) go(cur + 1, true); });
+  bs[0].classList.add('on');
+});
+</script>
+
 </body>
 </html>
