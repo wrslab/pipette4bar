@@ -16,8 +16,8 @@
 
 *Assembly of the end-effector in eight chapters (click one to jump to it; the next one follows automatically), twice
 the real speed, short pauses cut: bushings pressed into the printed parts, insert nuts embedded with a soldering
-iron, then the end-effector assembled from the prepared parts. The quick release of the pipette is shown at the
-bottom of the [overview](index.md) page.*
+iron, then the end-effector assembled from the prepared parts. The quick release of the pipette is shown on the
+[overview](index.md) page.*
 
 ## Steps
 
