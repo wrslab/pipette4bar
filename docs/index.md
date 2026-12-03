@@ -3,6 +3,7 @@
 A robot end-effector that operates a standard manual pipette with a single motor.
 
 <video controls muted playsinline preload="metadata" poster="video/pipetting_poster.jpg" style="width:100%">
+<source src="https://anonymous.4open.science/api/repo/pipette-ee-69C7/file/docs/video/pipetting.mp4" type="video/mp4">
 <source src="video/pipetting.mp4" type="video/mp4">
 </video>
 

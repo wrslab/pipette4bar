@@ -1,6 +1,7 @@
 # Assembly guide
 
 <video controls muted playsinline preload="metadata" poster="video/assembly_poster.jpg" style="width:100%">
+<source src="https://anonymous.4open.science/api/repo/pipette-ee-69C7/file/docs/video/assembly.mp4" type="video/mp4">
 <source src="video/assembly.mp4" type="video/mp4">
 </video>
 
