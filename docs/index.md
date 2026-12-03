@@ -47,3 +47,15 @@ linkage FB2 presses the tip ejector. The crank on the motor (green) and the fram
 
 - Printable parts (STL, `hardware/stl`) and assembly and metal parts (STEP, `hardware/step`): file list in the
   [hardware README](../hardware/README.md)
+
+## Quick release
+
+<div class="chap">
+<video controls muted playsinline preload="metadata" poster="video/qr_1.jpg" src="video/qr_1.mp4"></video>
+<ol>
+<li><button type="button" data-src="video/qr_1.mp4" data-poster="video/qr_1.jpg"><b>1</b> Pipette taken out <span>0:23</span></button></li>
+<li><button type="button" data-src="video/qr_2.mp4" data-poster="video/qr_2.jpg"><b>2</b> Pipette put back <span>0:34</span></button></li>
+</ol>
+</div>
+
+*The pipette taken out of the end-effector and put back, in two chapters; twice the real speed.*

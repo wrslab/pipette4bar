@@ -11,14 +11,13 @@
 <li><button type="button" data-src="video/asm_6.mp4" data-poster="video/asm_6.jpg"><b>6</b> Crank on the motor flange <span>0:47</span></button></li>
 <li><button type="button" data-src="video/asm_7.mp4" data-poster="video/asm_7.jpg"><b>7</b> Camera <span>0:43</span></button></li>
 <li><button type="button" data-src="video/asm_8.mp4" data-poster="video/asm_8.jpg"><b>8</b> Pipette and pivot support <span>0:31</span></button></li>
-<li><button type="button" data-src="video/asm_9.mp4" data-poster="video/asm_9.jpg"><b>9</b> Quick release: pipette out and back in <span>0:56</span></button></li>
 </ol>
 </div>
 
-*Assembly of the end-effector in nine chapters (click one to jump to it; the next one follows automatically), twice
+*Assembly of the end-effector in eight chapters (click one to jump to it; the next one follows automatically), twice
 the real speed, short pauses cut: bushings pressed into the printed parts, insert nuts embedded with a soldering
-iron, the end-effector assembled from the prepared parts, and finally the quick release of the pipette (taken out
-and put back).*
+iron, then the end-effector assembled from the prepared parts. The quick release of the pipette is shown at the
+bottom of the [overview](index.md) page.*
 
 ## Steps
 
