@@ -29,6 +29,10 @@ h2 { font-size: 1.3rem; margin: 1.8em 0 .6em; padding-bottom: .25em; border-bott
 p, li { max-width: 72ch; }
 a { color: var(--accent); }
 img { max-width: 100%; height: auto; border-radius: 4px; }
+.row { display: flex; gap: 12px; align-items: flex-start; }
+.row figure { margin: 0; min-width: 0; flex-basis: 0; }
+.row img { display: block; width: 100%; }
+.row figcaption { font-size: .9rem; text-align: center; margin-top: 4px; }
 .tw { overflow-x: auto; margin: 1em 0; }
 table { border-collapse: collapse; width: 100%; font-size: .95rem; }
 th, td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
@@ -65,22 +69,12 @@ dispensing (with a close-up of the tip), and tip ejection. Twice the real speed,
 <p>The two four-bar linkages drawn on the prototype: (a) the front linkage FB1 presses the plunger, (b) the rear
 linkage FB2 presses the tip ejector. The crank on the motor (green) and the frame (yellow) are shared.</p>
 <h2>CAD model</h2>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Linkage side</th>
-<th>Robot-mount side</th>
-<th>On a COBOTTA</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img alt="" src="img/onshape_ee_linkage.png" /></td>
-<td><img alt="" src="img/onshape_ee_mount.png" /></td>
-<td><img alt="" src="img/onshape_ee_cobotta.png" /></td>
-</tr>
-</tbody>
-</table></div>
+<div class="row">
+<figure style="flex:600"><img src="img/onshape_ee_linkage.png" alt="Linkage side"><figcaption>Linkage side</figcaption></figure>
+<figure style="flex:600"><img src="img/onshape_ee_mount.png" alt="Robot-mount side"><figcaption>Robot-mount side</figcaption></figure>
+<figure style="flex:976"><img src="img/onshape_ee_cobotta.png" alt="On a COBOTTA"><figcaption>On a COBOTTA</figcaption></figure>
+</div>
+
 <h2>Build one</h2>
 <ol>
 <li><a href="bom.html">Bill of materials</a>: printed parts and purchased parts</li>

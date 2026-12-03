@@ -25,9 +25,11 @@ linkage FB2 presses the tip ejector. The crank on the motor (green) and the fram
 
 ## CAD model
 
-| Linkage side | Robot-mount side | On a COBOTTA |
-|---|---|---|
-| ![](img/onshape_ee_linkage.png) | ![](img/onshape_ee_mount.png) | ![](img/onshape_ee_cobotta.png) |
+<div class="row">
+<figure style="flex:600"><img src="img/onshape_ee_linkage.png" alt="Linkage side"><figcaption>Linkage side</figcaption></figure>
+<figure style="flex:600"><img src="img/onshape_ee_mount.png" alt="Robot-mount side"><figcaption>Robot-mount side</figcaption></figure>
+<figure style="flex:976"><img src="img/onshape_ee_cobotta.png" alt="On a COBOTTA"><figcaption>On a COBOTTA</figcaption></figure>
+</div>
 
 ## Build one
 

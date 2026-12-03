@@ -8,7 +8,6 @@
 *Assembly of the end-effector (about 5 min 25 s, twice the real speed, short pauses cut): bushings pressed into the
 printed parts, insert nuts embedded with a soldering iron, then the end-effector assembled from the prepared parts.
 Mounting on the robot is shown at the start of the pipetting video on the [overview](index.md) page.*
-
 ## Steps
 
 1. Print the parts ([bill of materials](bom.md)) and remove the supports.
