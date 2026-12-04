@@ -16,5 +16,5 @@ pip install -r requirements.txt
 cd control
 python scan.py COM3
 python calibrate.py
-python demo_cycle.py 3
+python demo_cycle.py
 ```

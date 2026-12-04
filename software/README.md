@@ -18,13 +18,13 @@ Run the scripts from inside `control/`.
 | `scan.py` | Read-only check: finds the motor at any baud rate and prints its state |
 | `calibrate.py` | Once per build: records the neutral position and the first-stop and full-stroke positions to `config.json` |
 | `pipette.py` | `Pipette` class: `press_first_stop`, `aspirate`, `dispense`, `full_press`, `eject`, `release` |
-| `demo_cycle.py` | Pipetting cycles by hand (Enter between steps), then tip ejection |
+| `demo_cycle.py` | Hand-held pipetting cycle with beeps telling when to move: first stop, aspirate, dispense (first stop, blow-out), tip ejection; the presses are those of the robot runs |
 | `config.json` | Calibration of the prototype in the paper; replace it with your own (`calibrate.py`) |
 
 ```
 python scan.py COM3            # or /dev/ttyUSB0
 python calibrate.py            # no tip, no liquid
-python demo_cycle.py 3         # 3 cycles, then eject the tip
+python demo_cycle.py           # one cycle, then eject the tip (--no-eject, --log)
 ```
 
 How it works: the motor runs in current-based position mode. Every press is driven towards a goal beyond the

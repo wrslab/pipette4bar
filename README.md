@@ -17,7 +17,7 @@ cd software
 pip install -r requirements.txt
 cd control
 python calibrate.py        # once per build
-python demo_cycle.py 3     # three pipetting cycles by hand, then eject the tip
+python demo_cycle.py       # one hand-held pipetting cycle, then eject the tip
 ```
 
 ## Licences

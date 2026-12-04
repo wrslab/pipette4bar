@@ -3,7 +3,7 @@
   "baud": 1000000,
   "id": 4,
   "sign": 1,
-  "neutral": 1993,
-  "stop1_offset": 324,
-  "full_offset": 434
+  "neutral": 2070,
+  "stop1_offset": 247,
+  "full_offset": 357
 }
