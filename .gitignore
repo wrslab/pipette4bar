@@ -3,3 +3,4 @@ __pycache__/
 *.csv
 !software/figures/data/*.csv
 software/figures/out/
+old_assets/
