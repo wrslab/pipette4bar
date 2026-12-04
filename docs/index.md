@@ -1,6 +1,20 @@
 # Single-Motor Pipette End-Effector
 
-A robot end-effector that operates a standard manual pipette with a single motor.
+A robot end-effector that operates both buttons of a standard manual pipette, the two-stage plunger and the tip
+ejector, with a single motor. The pipette (Gilson PIPETMAN P200L, 20 to 200 µL) is not modified.
+
+## Contributions
+
+1. **Stacked, coupled dual four-bar linkage.** Two four-bar linkages are stacked on one motor flange and share one
+   frame: turning the motor one way presses the plunger (FB1), turning it the other way presses the tip ejector
+   (FB2). One motor operates both buttons without a switching mechanism.
+2. **Two-step dimensional optimization for trajectory and force.** Under the space limits of the pipette, the first
+   step reaches a closed-form lower bound of the press-trajectory error; the second step, within a 0.1 mm trajectory
+   tolerance, lowers the largest joint force by 31% (to 125 N) and keeps the motor torque below
+   3.0 N·m.
+3. **Two-stage pressing as with a manual pipette.** An envelope press tip keeps the contact on the plunger axis in
+   the high-force second stage. The motor current separates the two plunger stages, so the press stops at the first
+   stop to take up and deliver the set volume, and the second stage blows out the liquid left in the tip.
 
 <div class="chap">
 <video controls muted playsinline preload="metadata" poster="video/pip_1.jpg" src="video/pip_1.mp4"></video>
@@ -26,11 +40,8 @@ Twice the real speed, except the dispensing.*
 
 *The pipette taken out of the end-effector and put back, in two chapters; twice the real speed.*
 
-- **One motor, two buttons.** Two four-bar linkages are stacked on one motor flange and share one frame. Turning
-  the motor one way presses the two-stage plunger (FB1); turning it the other way presses the tip ejector (FB2).
-- **Uses the pipette you already have.** The pipette (Gilson PIPETMAN P200L, 20 to 200 µL) is not modified and can
-  be exchanged in about one minute.
-- **Mounts on different robots.** A flange plate on the back; shown in the video on a DENSO COBOTTA.
+The end-effector mounts on a robot through a flange plate, the only robot-specific part; the videos show it on a
+DENSO COBOTTA. The pipette can be exchanged in about one minute.
 
 ## How it works
 
