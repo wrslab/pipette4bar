@@ -8,13 +8,12 @@ serve them as a website under /w/).
 docs/.nojekyll is written too, so GitHub Pages serves the HTML as is.
 
 usage: python tools/build_docs_html.py        (needs: pip install markdown)
-After the review, set REPO_URL to the public repository (e.g. https://github.com/<owner>/<repo>/blob/main).
 """
 import re
 from pathlib import Path
 import markdown
 
-REPO_URL = 'https://anonymous.4open.science/r/pipette-ee-69C7'
+REPO_URL = 'https://github.com/wrslab/pipette4bar'
 DOCS = Path(__file__).resolve().parent.parent / 'docs'
 PAGES = [('index', 'Overview'), ('bom', 'Bill of materials'), ('assembly', 'Assembly'), ('software', 'Software')]
 SITE = 'Single-Motor Pipette End-Effector'
@@ -95,7 +94,7 @@ def fix_links(html):
         if re.match(r'^[a-z]+:', url) or url.startswith('#'):
             return m.group(0)
         if url.startswith('../'):                              # outside docs/: the repository browser
-            url = REPO_URL + '/' + url[3:]
+            url = REPO_URL + '/blob/main/' + url[3:]
         elif url.endswith('.md') or '.md#' in url:             # another page of the site
             url = url.replace('.md', '.html', 1)
         return f'{attr}="{url}"'
@@ -116,7 +115,7 @@ def page(name, title, body):
 </head>
 <body>
 <header><div class="in"><p class="site">{SITE}</p><p class="tag">{TAGLINE}</p></div></header>
-<nav><div class="in">{nav}<a href="{REPO_URL}/">Files</a></div></nav>
+<nav><div class="in">{nav}<a href="{REPO_URL}">Files</a></div></nav>
 <main>
 {body}
 </main>
